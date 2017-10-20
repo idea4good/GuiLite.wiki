@@ -8,4 +8,5 @@ We hope you can develop some stable feature with GuiLite, then you can run your 
 
 GuiLite and GuiLiteSamples are open source, you can get code here:
 https://github.com/idea4good/GuiLite
+
 https://github.com/idea4good/GuiLiteSamples
