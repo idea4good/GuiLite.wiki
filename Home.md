@@ -1,12 +1,3 @@
-Welcome to the GuiLite wiki!
-
-GuiLite is a UI framework for Linux, Android, Windows(include IOT, VR, MR). It has only 6000 lines code, easy to learn and extend.
-
-GuiLite is a embeded UI framework, it can work with QT/MFC/UWP APP, this mean you can not only develop your UI with Guilite, and also get QT/MFC/UWP/Android UI feature as well.
-
-We hope you can develop some stable feature with GuiLite, then you can run your APP on Linux/Android/Windows/VR/MR at same time.
-
-GuiLite and GuiLiteSamples are open source, you can get code here:
-https://github.com/idea4good/GuiLite
-
-https://github.com/idea4good/GuiLiteSamples
+* GuiLite has 5000 lines of C++ code, providing UI framework for all platforms for developers. Just like the pictures above, GuiLite can run on iOS, Android, GNU/Linux, Windows and macOS platforms.
+* GuiLite is a embedded UI framework. It can work with Qt/MFC/UWP/XCode, which means you can get not only GuiLite features but also iOS/Android/macOS/Qt/MFC/UWP features.
+* GuiLite can work with other languages(e.g. Swift, Java, C#).
